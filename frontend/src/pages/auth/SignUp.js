@@ -36,7 +36,7 @@ const SignUp = () => {
 
     try {
       const res = await axios.post(
-        "http://localhost:5001/api/auth/signup",
+        "/api/auth/signup",
         formData
       );
       console.log("Signup success:", res.data);

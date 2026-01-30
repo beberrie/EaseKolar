@@ -45,7 +45,7 @@ const Chatbot = () => {
     try {
       const token = localStorage.getItem("token");
       const res = await axios.post(
-        "http://localhost:5001/api/chatbot",
+        "/api/chatbot",
         { question: trimmed },
         {
           headers: token ? { Authorization: `Bearer ${token}` } : {},

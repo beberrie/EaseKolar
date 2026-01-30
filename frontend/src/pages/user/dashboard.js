@@ -51,9 +51,9 @@ export default function Dashboard() {
       setErr("");
       try {
         const [schRes, profileRes, bookmarksRes] = await Promise.all([
-          axios.get("http://localhost:5001/api/scholarships", { headers: authHeader }),
-          token ? axios.get("http://localhost:5001/api/auth/profile", { headers: authHeader }) : Promise.resolve({ data: { user: null } }),
-          token ? axios.get("http://localhost:5001/api/bookmarks", { headers: authHeader }) : Promise.resolve({ data: { bookmarks: [] } }),
+          axios.get("/api/scholarships", { headers: authHeader }),
+          token ? axios.get("/api/auth/profile", { headers: authHeader }) : Promise.resolve({ data: { user: null } }),
+          token ? axios.get("/api/bookmarks", { headers: authHeader }) : Promise.resolve({ data: { bookmarks: [] } }),
         ]);
 
         const allScholarships = Array.isArray(schRes.data.scholarships) ? schRes.data.scholarships : [];

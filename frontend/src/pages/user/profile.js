@@ -22,7 +22,7 @@ function Profile() {
           return;
         }
 
-        const response = await axios.get("http://localhost:5001/api/auth/profile", {
+        const response = await axios.get("/api/auth/profile", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
@@ -43,7 +43,7 @@ function Profile() {
         if (!token) return;
 
         // Fetch bookmarks count
-        const bookmarksResponse = await axios.get("http://localhost:5001/api/bookmarks", {
+        const bookmarksResponse = await axios.get("/api/bookmarks", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
@@ -85,7 +85,7 @@ function Profile() {
 
     try {
       const token = localStorage.getItem("token");
-      const response = await axios.put("http://localhost:5001/api/auth/profile", formData, {
+      const response = await axios.put("/api/auth/profile", formData, {
         headers: {
           Authorization: `Bearer ${token}`,
         },

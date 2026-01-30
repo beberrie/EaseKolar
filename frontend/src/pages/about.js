@@ -214,7 +214,7 @@ export default function About() {
               </p>
               <div className="member-socials">
                 <a href="https://github.com/DrexReeeeee" className="social-placeholder" title="GitHub">GitHub</a>
-                <a href="https://www.linkedin.com/in/drixy-reece-irish-nacu-49627b108/" className="social-placeholder" title="LinkedIn">LinkedIn</a>
+                <a href="https://www.linkedin.com/in/drixy-reece-irish-nacu-49627b108" className="social-placeholder" title="LinkedIn">LinkedIn</a>
                 <a href="#" className="social-placeholder" title="Portfolio (Coming Soon)">Portfolio</a>
               </div>
             </div>

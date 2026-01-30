@@ -27,7 +27,7 @@ export default function ScholarshipsPage() {
   useEffect(() => {
     const fetchScholarships = async () => {
       try {
-        const res = await axios.get("http://localhost:5001/api/scholarships", axiosConfig);
+        const res = await axios.get("/api/scholarships", axiosConfig);
         setScholarships(res.data.scholarships || []);
         setError(null);
       } catch (err) {
@@ -48,7 +48,7 @@ export default function ScholarshipsPage() {
           return;
         }
 
-        const res = await axios.get("http://localhost:5001/api/bookmarks", axiosConfig);
+        const res = await axios.get("/api/bookmarks", axiosConfig);
 
         const bookmarked = (res.data.bookmarks || []).map((b) =>
           Number(b.Scholarship?.scholarship_id || b.scholarship_id)
@@ -93,10 +93,10 @@ export default function ScholarshipsPage() {
       const isBookmarked = bookmarkedIds.includes(id);
 
       if (isBookmarked) {
-        await axios.delete(`http://localhost:5001/api/bookmarks/${id}`, axiosConfig);
+        await axios.delete(`/api/bookmarks/${id}`, axiosConfig);
         setBookmarkedIds((prev) => prev.filter((x) => x !== id));
       } else {
-        await axios.post("http://localhost:5001/api/bookmarks", { scholarship_id: id }, axiosConfig);
+        await axios.post("/api/bookmarks", { scholarship_id: id }, axiosConfig);
         setBookmarkedIds((prev) => [...prev, id]);
       }
     } catch (err) {

@@ -29,7 +29,7 @@ export default function BookmarksPage() {
           return;
         }
 
-        const res = await axios.get("http://localhost:5001/api/bookmarks", axiosConfig);
+        const res = await axios.get("/api/bookmarks", axiosConfig);
         setBookmarks(res.data.bookmarks || []);
         setError(null);
       } catch (err) {
@@ -52,7 +52,7 @@ export default function BookmarksPage() {
     
     setBookmarkRemoving(scholarship_id);
     try {
-      await axios.delete(`http://localhost:5001/api/bookmarks/${scholarship_id}`, axiosConfig);
+      await axios.delete(`/api/bookmarks/${scholarship_id}`, axiosConfig);
 
       setBookmarks((prev) =>
         prev.filter((b) => b.Scholarship.scholarship_id !== scholarship_id)

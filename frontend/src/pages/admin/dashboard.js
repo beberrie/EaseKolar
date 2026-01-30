@@ -31,7 +31,7 @@ const Dashboard = () => {
   const [activityPerPage] = useState(5);
 
   const token = localStorage.getItem("token");
-  const API_URL = "http://localhost:5001/api/admin/scholarships";
+  const API_URL = "/api/admin/scholarships";
 
   const api = useMemo(() => {
     return axios.create({

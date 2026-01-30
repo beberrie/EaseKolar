@@ -10,7 +10,6 @@
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-  /* Allow scrolling */
   overflow-y: auto;
 }
 
@@ -18,12 +17,9 @@
   flex: 1;
   padding: 2rem;
   background: var(--primary-bg);
-  /* Ensure content can scroll under header */
   margin-top: 70px;
 }
 
-
-/* ===== RESPONSIVE DESIGN ===== */
 
 /* Tablet */
 @media (max-width: 1024px) {

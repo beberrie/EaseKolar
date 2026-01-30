@@ -1,16 +1,10 @@
 /* frontend/src/pages/admin/styles/admin.css */
 
-/* ===========================
-   ROOT & BASE STYLES
-   =========================== */
 .admin-dashboard-page {
   min-height: 100vh;
   background: var(--background-color);
 }
 
-/* ===========================
-   ADMIN HEADER
-   =========================== */
 .admin-header {
   position: relative;
   margin-bottom: 0;
@@ -105,9 +99,6 @@
   line-height: 1.5;
 }
 
-/* ===========================
-   ADMIN HEADER RIGHT SECTION
-   =========================== */
 .admin-header-right {
   display: flex;
   flex-direction: column;
@@ -116,9 +107,6 @@
   padding-bottom: 1rem;
 }
 
-/* ===========================
-   LOGOUT BUTTON - TOP RIGHT
-   =========================== */
 .admin-dashboard-page .logout-btn {
   position: absolute;
   top: 1rem;
@@ -154,9 +142,6 @@
   height: 16px;
 }
 
-/* ===========================
-   ADMIN STATS PREVIEW
-   =========================== */
 .admin-stats-preview {
   display: flex;
   gap: 1.5rem;
@@ -187,9 +172,6 @@
   font-weight: 500;
 }
 
-/* ===========================
-   PAGE WRAPPER
-   =========================== */
 .page-wrapper {
   max-width: 1400px;
   margin: 0 auto;
@@ -200,9 +182,6 @@
   margin-top: -1rem;
 }
 
-/* ===========================
-   ALERTS
-   =========================== */
 .alert {
   display: flex;
   align-items: center;
@@ -237,9 +216,6 @@
   border: 1px solid #fca5a5;
 }
 
-/* ===========================
-   TABS
-   =========================== */
 .admin-tabs {
   display: flex;
   gap: 0.5rem;
@@ -275,9 +251,6 @@
   background: rgba(102, 126, 234, 0.05);
 }
 
-/* ===========================
-   CONTENT GRID
-   =========================== */
 .content-grid {
   display: grid;
   gap: 2rem;
@@ -308,9 +281,6 @@
   grid-template-columns: 1fr;
 }
 
-/* ===========================
-   CONTENT CARDS
-   =========================== */
 .content-card {
   background: var(--card-background);
   border: 1px solid var(--border-color);
@@ -374,9 +344,7 @@
   min-height: 0;
 }
 
-/* ===========================
-   ADMIN STATS
-   =========================== */
+
 .stats-grid-admin {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -443,9 +411,6 @@
   line-height: 1.4;
 }
 
-/* ===========================
-   QUICK ACTIONS
-   =========================== */
 .quick-actions {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -477,9 +442,6 @@
   box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
 }
 
-/* ===========================
-   ACTIVITY LIST
-   =========================== */
 .activity-list {
   padding: 2rem;
   flex: 1;
@@ -548,9 +510,6 @@
   font-size: 0.9375rem;
 }
 
-/* ===========================
-   TWO COLUMN FORM LAYOUT
-   =========================== */
 .form-two-column {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -610,9 +569,6 @@
   min-height: 80px;
 }
 
-/* ===========================
-   FORM STYLES (MODAL)
-   =========================== */
 .form-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -649,9 +605,6 @@
   transform: translateY(0);
 }
 
-/* ===========================
-   SCHOLARSHIPS LIST
-   =========================== */
 .scholarships-list {
   padding: 2rem;
   flex: 1;
@@ -699,9 +652,6 @@
   flex-direction: column;
 }
 
-/* ===========================
-   TABLE STYLES
-   =========================== */
 .scholarships-table {
   width: 100%;
   border-collapse: collapse;
@@ -762,9 +712,6 @@
   color: var(--text-primary);
 }
 
-/* ===========================
-   PAGINATION
-   =========================== */
 .pagination-container {
   display: flex;
   justify-content: space-between;
@@ -851,9 +798,6 @@
   font-weight: 600;
 }
 
-/* ===========================
-   STATUS BADGE
-   =========================== */
 .status-badge {
   padding: 0.5rem 1rem;
   border-radius: 1.5rem;
@@ -877,9 +821,6 @@
   border: 1px solid #fca5a5;
 }
 
-/* ===========================
-   ACTION BUTTONS
-   =========================== */
 .action-buttons {
   display: flex;
   gap: 0.625rem;
@@ -932,9 +873,6 @@
   flex-shrink: 0;
 }
 
-/* ===========================
-   MODAL
-   =========================== */
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -1049,9 +987,6 @@
   box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
 }
 
-/* ===========================
-   MODAL ACTIONS
-   =========================== */
 .modal-actions {
   display: flex;
   gap: 1rem;
@@ -1088,9 +1023,6 @@
   transform: none;
 }
 
-/* ===========================
-   LOADING SPINNER
-   =========================== */
 .loading-spinner {
   width: 40px;
   height: 40px;
@@ -1116,9 +1048,6 @@
   100% { transform: rotate(360deg); }
 }
 
-/* ===========================
-   RESPONSIVE DESIGN
-   =========================== */
 @media (max-width: 1024px) {
   .admin-header-content {
     flex-direction: column;
@@ -1272,9 +1201,6 @@
   }
 }
 
-/* ===========================
-   ACCESSIBILITY IMPROVEMENTS
-   =========================== */
 @media (prefers-reduced-motion: reduce) {
   * {
     animation-duration: 0.01ms !important;
@@ -1283,7 +1209,6 @@
   }
 }
 
-/* Focus styles for better accessibility */
 .tab-button:focus,
 .quick-action-btn:focus,
 .save-changes-btn:focus,
@@ -1308,9 +1233,6 @@
   }
 }
 
-/* ===========================
-   PRINT STYLES
-   =========================== */
 @media print {
   .admin-dashboard-page {
     background: white;
@@ -1341,10 +1263,6 @@
   }
 }
 
-/* ===========================
-   LOGOUT CONFIRMATION MODAL
-   - Clean spacing & alignment fixes
-   =========================== */
 
 /* Keep existing modal styles but adjust for better spacing */
 .logout-modal .modal-content {
